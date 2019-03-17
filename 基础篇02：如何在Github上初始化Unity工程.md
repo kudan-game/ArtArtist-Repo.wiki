@@ -8,7 +8,7 @@
 
 3. 打开并登陆GitHub Desktop -> `Clone Repository` ：选择要克隆的github存储库，并设置一个Local Path用于存放这个存储库（不需要提前创建），例如：`C:\GitHub\second-experiment`。点击`clone`完成关联repo。
 
-![image](https://raw.githubusercontent.com/wiki/kudan-game/second-experiment/image/clone.JPG)
+![image](https://raw.githubusercontent.com/wiki/kudan-game/ArtArtist/image/clone.JPG)
 
 4. 在新目录创建Unity工程（或将已有的Unity工程拷贝至当前目录），并将.gitignore文件复制一份到工程主目录中。观察GitHub Desktop中的`changes`，全部提交至`master`，然后推送至远端`origin`，完成Unity工程在Github上的初始化。
 
