@@ -1,6 +1,6 @@
 ### 1.git fetch与git pull的区别
 
-![git fetch与git pull](https://raw.githubusercontent.com/wiki/kudan-game/second-experiment/image/git.jpg)
+![git fetch与git pull](https://raw.githubusercontent.com/wiki/kudan-game/ArtArtist/image/git.jpg)
 
 可以简单的概括为：
 
