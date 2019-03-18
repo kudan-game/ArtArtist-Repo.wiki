@@ -21,6 +21,8 @@ persistentDataPath：此属性用于返回一个持久化数据存储目录的�
 
 `private string pathFile = Application.persistentDataPath + "/redapple.txt";`
 
+完整读写代码实例如下：
+
 ```
         private string pathFile = Application.persistentDataPath + "/redapple.txt";
         private string strIP = null;
