@@ -40,6 +40,17 @@ persistentDataPath：此属性用于返回一个持久化数据存储目录的�
             }
             return ret;
         }
+        //读取文件
+        public bool ReadFromFile(string path, int length, ref string[] data)
+        {
+            StreamReader sr = new StreamReader(path);
+            for (int i = 0; i < length; i++)
+            {
+                data[i] = sr.ReadLine();
+            }
+            sr.Close();
+            return true;
+        }
         //写入数据
         public bool WriteData(string strip, string strport)
         {
@@ -64,17 +75,7 @@ persistentDataPath：此属性用于返回一个持久化数据存储目录的�
             sw.Close();
             return true;
         }
-        //读取文件
-        public bool ReadFromFile(string path, int length, ref string[] data)
-        {
-            StreamReader sr = new StreamReader(path);
-            for (int i = 0; i < length; i++)
-            {
-                data[i] = sr.ReadLine();
-            }
-            sr.Close();
-            return true;
-        }
+
 ```
 
 
