@@ -3,9 +3,13 @@
 ### 方式一：PlayerPrefs——Unity自带的持久化方法
 PlayerPrefs：它的工作原理是以键值对的形式将数据保存在文件中。
 
-`PlayerPrefs.SetString("A_name", m_inputField.text);//保存A_name, m_inputField.text键值对`
+//保存A_name, m_inputField.text键值对
 
-`m_inputField.text = PlayerPrefs.GetString("A_name","default name");//读取A_name键的值，default name对应空值`
+`PlayerPrefs.SetString("A_name", m_inputField.text);`
+
+//读取A_name键的值，default name对应空值
+
+`m_inputField.text = PlayerPrefs.GetString("A_name","default name");`
 
 PlayerPrefs是一个持久化数据的字典存储格式，发现这个方法是可以保存到硬盘文件的（windows是注册表中。。），而且使用是可以跨Scene的。
 
