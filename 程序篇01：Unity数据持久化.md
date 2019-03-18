@@ -19,11 +19,15 @@ persistentDataPath：此属性用于返回一个持久化数据存储目录的�
 
 例如先声明目录文件全路径：
 
-`pathFile = Application.persistentDataPath + "/redapple.txt";`
+`private string pathFile = Application.persistentDataPath + "/redapple.txt";`
 
 ```
+        private string pathFile = Application.persistentDataPath + "/redapple.txt";
+        private string strIP = null;
+        private string strPort = null;
+        public string[] pData;//存放端口和ip地址的数组
        //读取数据
-        bool ReadData()
+        public bool ReadData()
         {
             bool ret = false;
             if (ReadFromFile(pathFile, 2, ref pData))
@@ -35,7 +39,7 @@ persistentDataPath：此属性用于返回一个持久化数据存储目录的�
             return ret;
         }
         //写入数据
-        bool WriteData(string strip, string strport)
+        public bool WriteData(string strip, string strport)
         {
             bool ret = false;
             pData[0] = strip;
@@ -61,15 +65,11 @@ persistentDataPath：此属性用于返回一个持久化数据存储目录的�
         //读取文件
         public bool ReadFromFile(string path, int length, ref string[] data)
         {
-            //StreamWriter sw = new StreamWriter(path);
             StreamReader sr = new StreamReader(path);
-            //sw.Write("");
             for (int i = 0; i < length; i++)
             {
-                //sw.WriteLine(data[i]);
                 data[i] = sr.ReadLine();
             }
-            //sw.Close();
             sr.Close();
             return true;
         }
