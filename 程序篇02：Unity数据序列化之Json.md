@@ -140,4 +140,4 @@ public class TestSaveJson : MonoBehaviour
 
 
 运行结果如下：
-![](https://raw.githubusercontent.com/wiki/kudan-game/ArtArtist/image/Serializable.jpg)
+![image](https://raw.githubusercontent.com/wiki/kudan-game/ArtArtist/image/Serializable.JPG)
