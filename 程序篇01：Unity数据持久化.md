@@ -27,7 +27,7 @@ persistentDataPath：此属性用于返回一个持久化数据存储目录的�
         private string pathFile = Application.persistentDataPath + "/redapple.txt";
         private string strIP = null;
         private string strPort = null;
-        public string[] pData;//存放端口和ip地址的数组
+        public string[] pData;//存放两个持久化数据
        //读取数据
         public bool ReadData()
         {
