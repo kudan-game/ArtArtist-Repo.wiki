@@ -2,15 +2,22 @@
 
 ### 方式一：PlayerPrefs——Unity自带的持久化方法
 PlayerPrefs：它的工作原理是以键值对的形式将数据保存在文件中。
+
 `PlayerPrefs.SetString("A_name", m_inputField.text);//保存A_name, m_inputField.text键值对`
+
 `m_inputField.text = PlayerPrefs.GetString("A_name","default name");//读取A_name键的值，default name对应空值`
+
 PlayerPrefs是一个持久化数据的字典存储格式，发现这个方法是可以保存到硬盘文件的（windows是注册表中。。），而且使用是可以跨Scene的。
 
 ### 方式二：Application.persistentDataPath——Unity提供的应用持久化数据路径
+
 persistentDataPath：此属性用于返回一个持久化数据存储目录的路径，可以在此路径下存储一些持久化的数据文件。
+
 例如先声明目录文件全路径：
+
 `pathFile = Application.persistentDataPath + "/redapple.txt";`
-(```)
+
+```
        //读取数据
         bool ReadData()
         {
@@ -62,6 +69,6 @@ persistentDataPath：此属性用于返回一个持久化数据存储目录的�
             sr.Close();
             return true;
         }
-(```)
+```
 
 
