@@ -21,6 +21,9 @@ persistentDataPath：此属性用于返回一个持久化数据存储目录的�
 
 `private string pathFile = Application.persistentDataPath + "/redapple.txt";`
 
+实例输出的路径为：
+`C:/Users/heave/AppData/LocalLow/DefaultCompany/New Unity Project/redapple.txt`
+
 完整读写代码实例如下：
 
 ```
