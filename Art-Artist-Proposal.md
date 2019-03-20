@@ -29,3 +29,4 @@
 - [ ] 4.初步确定repo branch的种类。
 ****
 [[image/Art Artist Demo.png]]
+[[image/Art Artist Demo ART.png]]
