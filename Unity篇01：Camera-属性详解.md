@@ -1,4 +1,4 @@
-### 在Unity中创建一个Camera后，除了默认带一个Transform组件外，还会附带Flare Layer、GUI Layer、Audio Listener等4个组件，如下图。
+在Unity中创建一个Camera后，除了默认带一个Transform组件外，还会附带Flare Layer、GUI Layer、Audio Listener等4个组件，如下图。
 
 [[image/camera.jpeg]]
 
@@ -11,6 +11,8 @@
 **Depth only**：仅深度，该模式用于对象不被裁剪。
 
 **Don't Clear**：不清除，该模式不清楚任何颜色和或深度缓存，但这样做每帧渲染的结果都会叠加在下一帧之上。一般与自定义的Shader(着色器)配合使用。
+
+****
 
 重点说明下Depth only和Don't Clear。
 1）、如下图所示：由于球被立方体挡住了，所以主摄像显示出来的只能是立方体
@@ -26,6 +28,8 @@
 2）、Don't Clear先看看如下效果图。由于没有清除上一帧数据，所以我在向上拖得过程中，会留有残留的白色。
 
 [[image/depth1.gif]]
+
+****
 
 **Culling Mask**：剔除遮罩，根据对象所指定的层来控制渲染的对象。
 
