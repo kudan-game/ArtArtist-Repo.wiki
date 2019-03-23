@@ -1,4 +1,4 @@
-## 本期抄作业
+
 [[image/unitylifecircle.png]]
 
 上面一张图，描述了Unity在3.4版本时的脚本生命周期函数流程图的部分内容。
