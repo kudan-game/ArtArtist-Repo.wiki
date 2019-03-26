@@ -10,6 +10,8 @@
 
 [[基础篇05：Github常用QA|基础篇05：Github常用QA]]
 
+[[基础篇06：游戏中名词中英文对照表（持续更新）]]
+
 ## Proposal
 [[Art Artist Proposal]]
 
