@@ -15,7 +15,6 @@
 ## Proposal
 [[Art Artist Proposal]]
 
-[[游戏实体类图设计（持续更新）]]
 
 ## 程序篇
 [[程序篇01：Unity数据持久化]]
