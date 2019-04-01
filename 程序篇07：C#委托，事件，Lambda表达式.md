@@ -1,5 +1,47 @@
 ### 网上讲的不错的贴子，浅显易懂
 #### C#委托介绍：
+委托（delegate）是一种存储函数引用的类型。
+
+委托的定义指定了一个返回类型和一个参数列表。
+
+定义了委托之后，就可以声明该委托类型的变量，接着就可以把一个返回类型、参数列表跟委托一样的函数赋值给这个变量。
+
+委托的使用分两步：1、定义；2、声明（变量）；
+
+```
+using System;
+
+namespace _053_委托的使用
+{
+    //定义一个委托跟函数差不多，区别在于
+    //1、定义委托需要加上delegate关键字
+    //2、委托的定义不需要函数体
+    public delegate double MyDelegate(double param1, double param2);
+    class Program
+    {
+        static double Multiply(double param1, double param2)
+        {
+            return param1 * param2;
+        }
+
+        static double Divide(double param1, double param2)
+        {
+            return param1 / param2;
+        }
+        static void Main(string[] args)
+        {
+            //利用我们定义的委托类型声明了一个新的变量
+            MyDelegate de;
+            //当我们给一个委托的变量赋值的时候，返回值跟参数列表必须一样，否则无法赋值
+            de = Multiply;
+            Console.WriteLine(de(2.0, 34.1));
+            de = Divide;
+            Console.WriteLine(de(2.0, 34.1));
+            Console.ReadKey();
+        }
+    }
+}
+```
 
 <https://www.cnblogs.com/tommy-huang/p/4828589.html>
 
