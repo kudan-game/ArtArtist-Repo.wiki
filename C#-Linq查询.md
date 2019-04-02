@@ -118,7 +118,8 @@ namespace _013_LINQ
             //集合中所有都满足才返回true
             bool res1 = masterList.All(m => m.Menpai == "丐帮");
             //集合中只要有一个满足就返回true
-            bool res2 = masterList.Any(m => m.Menpai == "丐帮"); //可以用来判断列表中是否有某个属性为特定值的元素，很实用！
+            bool res2 = masterList.Any(m => m.Menpai == "丐帮"); 
+            //可以用来判断列表中是否有某个属性为特定值的元素，很实用！！！
             Console.WriteLine(res1);//false
             Console.WriteLine(res2);//true
         }
