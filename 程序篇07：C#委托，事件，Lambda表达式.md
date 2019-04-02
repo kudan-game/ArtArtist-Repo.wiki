@@ -1,5 +1,5 @@
-### 网上讲的不错的贴子，浅显易懂
-#### C#委托介绍：
+### 网上有很多讲的不错的贴子，浅显易懂
+### C#委托介绍：
 委托（delegate）是一种存储函数引用的类型。
 
 #### 如果我们要把方法当作参数来传递的化，就要用到委托。简单来说委托是一个类型，这个类型可以赋值一个方法的引用。
@@ -124,8 +124,110 @@ namespace _006_Func委托 {
 
 <https://blog.csdn.net/qq_37310110/article/details/85629006>
 
-#### C#事件介绍：
+### C#事件介绍：
+#### 事件（event）基于委托，为委托提供了一个发布/订阅机制，我们可以说事件是一种具有特殊签名的委托。
+#### 事件（event）是类或对象向其他类或对象通知发生的事情的一种特殊签名的委托。
 
+事件的声明：
+```public event 委托类型 事件名```
+事件使用event关键词来声明，他的返回值是一个委托类型。通常事件的命名，以名字+Event 作为他的名称，在编码中尽量使用规范命名，增加代码可以毒性。
+
+观察者模式
+
+Cat类：
+```using System;
+
+namespace _012_观察者设计模式_猫捉老鼠
+{
+    /// <summary>
+    /// 猫类
+    /// </summary>
+    class Cat
+    {
+        private string name;
+        private string color;
+        public Cat(string name, string color)
+        {
+            this.name = name;
+            this.color = color;
+        }
+        /// <summary>
+        /// 猫进屋(猫的状态发生改变)（被观察者的状态发生改变）
+        /// </summary>
+        //public void CatComing(Mouse mouse1,Mouse mouse2,Mouse mouse3)
+        public void CatComing()
+        {
+            Console.WriteLine(color + "的猫" + name + "过来了，喵喵喵 ...");
+            //mouse1.RunAway();
+            //mouse2.RunAway();
+            //mouse3.RunAway();
+            if (catCome != null)
+                catCome();
+        }
+        public event Action catCome;//声明一个事件 发布了一个消息
+    }
+}
+```
+Mouse类：
+```
+using System;
+
+namespace _012_观察者设计模式_猫捉老鼠
+{
+    /// <summary>
+    /// 观察者类：老鼠
+    /// </summary>
+    class Mouse
+    {
+        private string name;
+        private string color;
+
+        public Mouse(string name, string color, Cat cat)
+        {
+            this.name = name;
+            this.color = color;
+            cat.catCome += this.RunAway;//把自身的逃跑方法 注册进 猫里面  订阅消息
+        }
+        /// <summary>
+        /// 逃跑功能
+        /// </summary>
+        public void RunAway()
+        {
+            Console.WriteLine(color + "的老鼠" + name + "说： 老猫来， 赶紧跑， 我跑， 我使劲跑，我加速使劲跑 ...");
+        }
+    }
+}
+```
+Main:
+```
+using System;
+
+namespace _012_观察者设计模式_猫捉老鼠
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Cat cat = new Cat("加菲猫", "黄色");
+            Mouse mouse1 = new Mouse("米奇", "黑色", cat);
+            //cat.catCome += mouse1.RunAway;
+            //Mouse mouse2 = new Mouse("唐老鸭", "红色",cat);
+            //cat.catCome += mouse2.RunAway;
+            //Mouse mouse3 = new Mouse("xx", "红色",cat);
+            //cat.catCome += mouse3.RunAway;
+            Mouse mouse4 = new Mouse("水", "红色", cat);
+            //cat.catCome += mouse4.RunAway;
+            //cat.CatComing(mouse1,mouse2,mouse3);//猫的状态发生改变
+            // 在cat中调用了观察者的方法，当观察者发生改变的时候，需要同时修改被观察者的代码
+            cat.CatComing();
+            //cat.catCome();//事件不能再类的外部触发，只能在类的内部触发
+            Console.ReadKey();
+        }
+    }
+}
+```
+[[image/console1.JPG]]
+网上其他帖子介绍：
 <https://www.cnblogs.com/chunhui212/p/5892489.html>
 
 还有一篇也不错：
@@ -143,7 +245,7 @@ C#的Lambda 表达式都使用 Lambda 运算符 =>，该运算符读为“goes t
 可以将此表达式分配给委托类型，如下所示：
 ```
 delegate int del(int i);
-del myDelegate=x=>{return x*x;};
+del myDelegate = (x) => {return x*x;};
 int j = myDelegate(5); //j=25
 ```
 => 运算符具有与赋值运算符 (=) 相同的优先级，并且是右结合运算符。
