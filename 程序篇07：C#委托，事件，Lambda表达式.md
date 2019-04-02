@@ -227,6 +227,7 @@ namespace _012_观察者设计模式_猫捉老鼠
 }
 ```
 [[image/console1.JPG]]
+
 网上其他帖子介绍：
 <https://www.cnblogs.com/chunhui212/p/5892489.html>
 
