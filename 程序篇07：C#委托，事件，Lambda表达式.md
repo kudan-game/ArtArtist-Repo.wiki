@@ -2,13 +2,13 @@
 #### C#委托介绍：
 委托（delegate）是一种存储函数引用的类型。
 
-如果我们要把方法当作参数来传递的化，就要用到委托。简单来说委托是一个类型，这个类型可以赋值一个方法的引用。
+#### 如果我们要把方法当作参数来传递的化，就要用到委托。简单来说委托是一个类型，这个类型可以赋值一个方法的引用。
 
 委托的定义指定了一个返回类型和一个参数列表。
 
 定义了委托之后，就可以声明该委托类型的变量，接着就可以把一个返回类型、参数列表跟委托一样的函数赋值给这个变量。
 
-委托的使用分两步：1、定义；2、声明（变量）；
+#### 委托的使用分两步：1、定义；2、声明（变量）；
 ```
 delegate void IntMethodInvoker(int x);
 ```
@@ -61,6 +61,65 @@ GetAString firstStringMethod = x.ToString;
 
 也可以把方法名直接给委托的示例。
 
+
+#### Action委托
+系统提供的内置委托类型，Action委托引用了一个void返回类型的方法，T表示方法参数。
+```
+namespace _005_Action委托 {
+    class Program {
+        static void PrintInt(int i)
+        {
+            Console.WriteLine(i);
+        }
+        static void PrintString(string str)
+        {
+            Console.WriteLine(str);
+        }
+        static void PrintDoubleInt(int i1, int i2)
+        {
+            Console.WriteLine(i1+i2);
+        }
+        static void Main(string[] args)
+        {
+            //定义了一个委托类型，这个类型可以指向一个没有返回值，有一个int参数的方法
+            //Action<int> a=PrintInt;
+            //定义了一个委托类型，这个类型可以指向一个没有返回值，有一个string参数的方法 在这里系统会自动寻找匹配的方法
+            //Action<string> a = PrintString;
+            //Action可以后面通过泛型去指定action指向的方法的多个参数的类型 ，参数的类型跟Action后面声明的委托类型是对应着的
+            Action<int, int> a = PrintDoubleInt;
+            a(34, 23);//57
+            Console.ReadKey();
+        }
+    }
+}
+```
+#### Func委托
+Func引用了一个带有一个返回值的方法，它可以传递0或者多到16个参数类型，和一个返回类型
+```
+Func<out TResult>
+Func<in T, out TResult>
+Func<in T1, in T2,..., in T16, out TResult>
+```
+```
+using System;
+
+namespace _006_Func委托 {
+    class Program {
+        static string DoubleInt(int a,int b)
+        {
+            int res = a + b;
+            return res.ToString();
+        }
+        static void Main(string[] args)
+        {
+            Func<int, int, string> Plus = DoubleInt;
+            string str=Plus(33, 78);
+            Console.WriteLine(str);//"111"
+            Console.ReadKey();
+        }
+    }
+}
+```
 <https://www.cnblogs.com/tommy-huang/p/4828589.html>
 
 <https://blog.csdn.net/qq_37310110/article/details/85629006>
