@@ -2,12 +2,19 @@
 #### C#委托介绍：
 委托（delegate）是一种存储函数引用的类型。
 
+如果我们要把方法当作参数来传递的化，就要用到委托。简单来说委托是一个类型，这个类型可以赋值一个方法的引用。
+
 委托的定义指定了一个返回类型和一个参数列表。
 
 定义了委托之后，就可以声明该委托类型的变量，接着就可以把一个返回类型、参数列表跟委托一样的函数赋值给这个变量。
 
 委托的使用分两步：1、定义；2、声明（变量）；
+```
+delegate void IntMethodInvoker(int x);
+```
+定义了一个委托叫做IntMethodInvoker，这个委托可以指向一个带有int类型，返回值是void的方法。
 
+委托的使用：
 ```
 using System;
 
@@ -42,6 +49,17 @@ namespace _053_委托的使用
     }
 }
 ```
+```
+GetAString firstStringMethod = new GetAString(x.ToString);
+```
+
+只需要把方法名给一个委托的构造方法就可以了。
+
+```
+GetAString firstStringMethod = x.ToString;
+```
+
+也可以把方法名直接给委托的示例。
 
 <https://www.cnblogs.com/tommy-huang/p/4828589.html>
 
