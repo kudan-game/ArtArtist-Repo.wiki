@@ -91,6 +91,12 @@ namespace _013_LINQ
                 Console.WriteLine(temp);
             }
 
+        }
+    }
+}
+```
+
+```
             //2、Linq联合查找
             //取得所学功夫杀伤力大于90的武林高手
             var res = from m in masterList
@@ -101,7 +107,8 @@ namespace _013_LINQ
             {
                 Console.WriteLine(i);
             }
-
+```
+```
             //3、对查询结果进行排序
             var res = from m in masterList
                       where m.Level > 8 && m.Menpai == "丐帮"
@@ -113,7 +120,8 @@ namespace _013_LINQ
             {
                 Console.WriteLine(i);
             }
-
+```
+```
             //4、量词操作符any all判断集合中是否满足某个条件
             //集合中所有都满足才返回true
             bool res1 = masterList.All(m => m.Menpai == "丐帮");
@@ -122,7 +130,5 @@ namespace _013_LINQ
             //可以用来判断列表中是否有某个属性为特定值的元素，很实用！！！
             Console.WriteLine(res1);//false
             Console.WriteLine(res2);//true
-        }
-    }
-}
+
 ```
