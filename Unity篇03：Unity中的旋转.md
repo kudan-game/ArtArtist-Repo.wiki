@@ -1,4 +1,8 @@
 ### 介绍Unity中的旋转类型
+
+更多Unity Transform的介绍：请看：https://www.cnblogs.com/eangulee/p/3572037.html
+
+
 ```1.transform.localEulerAngles```
 
 使用localEulerAngles进行旋转的时候，我们要使用```transform.localEulerAngles = new Vector3(x, y,z)```; 其中，new Vector(x,y,z)为游戏物体最终旋转到的目标角度，x.y,z的值分别都是以0为基准，假设游戏物体的初始角度为(x1,y1,z1),则游戏物体从(x1,y1,z1)旋转到(x,y,z),但是是以父游戏物体的坐标系为参考(自己是顶级游戏物体除外)，设置的角度是相对角度(类似于相对路径)。
