@@ -28,4 +28,3 @@
 - [ ] 3.根据技术评估再一次修改策划案使之可达成。
 - [ ] 4.初步确定repo branch的种类。
 ****
-[[image/Art Artist Demo.png]]
