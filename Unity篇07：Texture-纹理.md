@@ -33,4 +33,7 @@ https://www.xf.com/gonglue/113801
 
 7）LightMap:光照贴图。所有灯光的特性将被直接映射到Beast lightmapper并烘培到纹理，以此获得更好的性能。
 
+8) Single Channel: 如果采用单通道色彩模式。
+
+关于图像通道：https://blog.csdn.net/W614171629/article/details/81013615
 
