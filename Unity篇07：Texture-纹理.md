@@ -14,9 +14,16 @@ Default: 包含大部分texture导入的类型，也就是说将asset文件中�
 大部分类型可以使用这个文件作为texture。（2d工程中只有sprite和 tilemap 所以好像这个类型不能用，只能用Sprite（2D and UI）这个类型）
 
 Normal map（法线贴图类型）：可将图像颜色通道变成一个适合于法线映射的格式。将一个相对简单的3D模型贴上假的3D细节效果，2D应该用不到，详见:
+
 https://blog.csdn.net/by_mxy/article/details/9406755
 https://blog.csdn.net/cbbbc/article/details/70023642
 https://www.jianshu.com/p/be420cf04564
 
-Editor GUI and Legacy GUI（图形用户界面）：纹理适用于HUD/GUI所有的纹理格式
+Editor GUI and Legacy GUI（图形用户界面）：纹理适用于HUD/GUI所有的纹理格式。目前Unity没有提供内置的GUI可视化编辑器，因此GUI界面的制作需要全部通过编写脚本代码来实现。
+
+详见：https://www.xf.com/gonglue/113801
+
+Cursor（图标文件）：选择此类型纹理适用于光标所用的纹理格式。
+
+
 
