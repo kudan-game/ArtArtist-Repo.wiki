@@ -10,20 +10,27 @@ project视图中的图片或者视频的inspector即 Texture Importer。
 
 Texture type: 就是决定将图片导入为一个什么类型的文件，可以根据类型更改其导入后的属性，
 
-Default: 包含大部分texture导入的类型，也就是说将asset文件中的图片或视频更改为default的type，创建game object的时候，
+1）Default: 包含大部分texture导入的类型，也就是说将asset文件中的图片或视频更改为default的type，创建game object的时候，
 大部分类型可以使用这个文件作为texture。（2d工程中只有sprite和 tilemap 所以好像这个类型不能用，只能用Sprite（2D and UI）这个类型）
 
-Normal map（法线贴图类型）：可将图像颜色通道变成一个适合于法线映射的格式。将一个相对简单的3D模型贴上假的3D细节效果，2D应该用不到，详见:
+2）Normal map（法线贴图类型）：可将图像颜色通道变成一个适合于法线映射的格式。将一个相对简单的3D模型贴上假的3D细节效果，2D应该用不到，
 
+详见:
 https://blog.csdn.net/by_mxy/article/details/9406755
 https://blog.csdn.net/cbbbc/article/details/70023642
 https://www.jianshu.com/p/be420cf04564
 
-Editor GUI and Legacy GUI（图形用户界面）：纹理适用于HUD/GUI所有的纹理格式。目前Unity没有提供内置的GUI可视化编辑器，因此GUI界面的制作需要全部通过编写脚本代码来实现。
+3）Editor GUI and Legacy GUI（图形用户界面）：纹理适用于HUD/GUI所有的纹理格式。目前Unity没有提供内置的GUI可视化编辑器，因此GUI界面的制作需要全部通过编写脚本代码来实现。
 
-详见：https://www.xf.com/gonglue/113801
+详见：
+https://www.xf.com/gonglue/113801
 
-Cursor（图标文件）：选择此类型纹理适用于光标所用的纹理格式。
+4）Sprite(2D and UI) : 我们制作游戏或者虚拟UI界面就要选择这种格式设置。
 
+5）Cursor（图标文件）：选择此类型纹理适用于光标所用的纹理格式。build setting 中的 player setting 可以选择使用哪个cursor文件。
+
+6）聚光灯贴图 Cookie :该纹理适用于灯关游戏对象的Cookie。
+
+7）LightMap:光照贴图。所有灯光的特性将被直接映射到Beast lightmapper并烘培到纹理，以此获得更好的性能。
 
 
