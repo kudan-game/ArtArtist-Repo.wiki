@@ -1,3 +1,5 @@
+# 本篇介绍 Unity 中 Texture 的各种类型
+
 1 Texture 是在GameObjects之上，给予他们视觉效果的图片或者视频文件。
 
 在2d工程中，unity 把任何图片或者视频文件认定为Sprite。（3d中认定为texture）
