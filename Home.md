@@ -61,4 +61,6 @@
 [[Unity篇06：鼠标拖拽]]
 
 [[Unity篇07：Texture 纹理]]
+
+[[Unity篇08：transform 和 gameObject的关系]]
 ****
