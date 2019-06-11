@@ -32,5 +32,5 @@ gameobject.transform == this.transform == gameobject.transform.gameobject.tranfo
 ```
 
 ### 关于Unity类的继承关系如下：
-
+[[image/unityclass.jpg]]
 
