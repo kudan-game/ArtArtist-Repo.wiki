@@ -43,8 +43,6 @@
 
 [[程序篇12：Vector3类详解]]
 
-[[程序篇13：Unity输入Input类]]
-
 ## 美术篇
 [[美术篇01：总体美术风格]]
 
@@ -53,12 +51,9 @@
 ## Unity篇
 [[Unity篇01：Camera-属性详解]]
 
-
 [[Unity篇02：Unity脚本生命周期]]
 
-
 [[Unity篇03：Unity中的旋转]]
-
 
 [[Unity篇04：onGUI()]]
 
@@ -69,4 +64,6 @@
 [[Unity篇07：Texture 纹理]]
 
 [[Unity篇08：transform 和 gameObject的关系]]
+
+[[Unity篇09：Unity输入Input类]]
 ****
