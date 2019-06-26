@@ -1,5 +1,5 @@
 ### 本篇介绍Navigation及NavMeshAgent的基本使用
-
+***
 ### 一、制作可走路的地形
 
 1.将Plane及所有地面上的障碍物体在Inspector面板置为Navigation Static状态。（最好将所有静态障碍物归于一个gameobject下，挂到plane下也可）
