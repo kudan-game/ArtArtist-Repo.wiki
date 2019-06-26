@@ -34,7 +34,7 @@ public class PlayerMovementBangziAI : MonoBehaviour
         //属性：destination = 目标点位置;
         m_NavMeshAgent.destination = m_Transform.position;
 
-        //18行代码和21行代码作用一样，都是引导目的地的位置
+        //以上代码作用一样，都是引导目的地的位置
     }
 }
 ```
